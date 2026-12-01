@@ -1,5 +1,5 @@
 export const CONFIG = {
-  API_BASE_URL: process.env.NEXT_PUBLIC_API_BASE_URL || "https://onrender.com",
+  API_BASE_URL: process.env.NEXT_PUBLIC_API_BASE_URL || "https://bsit-2b-qpcd.onrender.com",
   STORAGE_KEYS: {
     ACCESS_TOKEN: "accessToken",
     REFRESH_TOKEN: "refreshToken",
