@@ -637,7 +637,7 @@ export default function DashboardPage() {
 
                     <div className="h-2 overflow-hidden rounded-full bg-[#302128]">
                       <div
-                        className="h-full rounded-full bg-gradient-to-r from-[#722F45] to-[#B65D7A] transition-all"
+                        className="h-full rounded-full bg-linear-to-r from-[#722F45] to-[#B65D7A] transition-all"
                         style={{ width: `${percentage}%` }}
                       />
                     </div>
